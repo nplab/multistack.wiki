@@ -5,3 +5,6 @@
 
 ## Lesestoff
 http://cnp.neclab.eu/getting-started
+https://code.google.com/p/netmap/source/browse/README.images#239
+https://lists.freebsd.org/pipermail/freebsd-net/2014-May/038738.html
+https://lists.freebsd.org/pipermail/freebsd-net/2014-May/038672.html
